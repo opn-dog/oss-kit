@@ -1,0 +1,11 @@
+export const EXIT_CODES = {
+  SUCCESS: 0,
+  VALIDATION_ERROR: 2,
+  AUTH_ERROR: 3,
+  EXTERNAL_FAILURE: 4,
+  QUALITY_GATE_FAILURE: 5,
+  SECURITY_GATE_FAILURE: 6,
+  HUMAN_ACTION_REQUIRED: 7
+} as const;
+
+export type ExitCode = (typeof EXIT_CODES)[keyof typeof EXIT_CODES];

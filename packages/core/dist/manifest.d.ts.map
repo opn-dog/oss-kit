@@ -1,0 +1,1 @@
+{"version":3,"file":"manifest.d.ts","sourceRoot":"","sources":["../src/manifest.ts"],"names":[],"mappings":"AAEA,OAAO,EAA+B,KAAK,qBAAqB,EAAE,MAAM,iBAAiB,CAAC;AAI1F,wBAAsB,YAAY,CAAC,GAAG,SAAgB,GAAG,OAAO,CAAC,qBAAqB,GAAG,IAAI,CAAC,CAO7F;AAED,wBAAsB,YAAY,CAChC,QAAQ,EAAE,qBAAqB,EAC/B,GAAG,SAAgB,GAClB,OAAO,CAAC,IAAI,CAAC,CAIf"}
